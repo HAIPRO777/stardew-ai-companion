@@ -18,7 +18,7 @@
 | 上游许可 | MIT，Copyright (c) 2026 Duckxy |
 | 我们的基线 | 上游提交 `b6919c80`（2026-10-26） |
 | 我们改了什么 | 见 [CHANGES.md](CHANGES.md) |
-| 本仓库改动部分 | 归 HAIPRO777，同样以 MIT 发布 |
+| 本仓库改动部分 | 归 HAIPRO777，**禁止商用**（见 [LICENSE-CHANGES](LICENSE-CHANGES)） |
 
 我们主要做了三件事：让 AI 能听见屏幕前的人类玩家说话，让 AI 能看见人类玩家在干什么，以及给 AI 加了一个自己改外貌的工具。细节全在 `CHANGES.md`。
 
@@ -92,13 +92,20 @@ dotnet build -c Release
 
 ## 许可
 
-MIT，全文见 [LICENSE](LICENSE)。
+这个仓库里有两种许可，各管各的：
 
-上游版权声明（必须保留）：
+**上游部分（原版代码）—— MIT**，全文见 [LICENSE](LICENSE)。上游版权声明必须保留：
 
 ```
 MIT License
 Copyright (c) 2026 Duckxy
 ```
 
-本仓库的改动部分同样以 MIT 发布，可以自由使用、修改、再发布。
+**我们改动和新增的部分 —— PolyForm Noncommercial 1.0.0**，全文见 [LICENSE-CHANGES](LICENSE-CHANGES)。一句话说清：
+
+- 自己玩、学习、研究、改着玩、分享给别人 —— **免费，随便用**
+- **拿去卖、拿去开店、拿去做产品收费 —— 不行，必须先找我授权**
+
+商业授权联系：**3292513928@qq.com**
+
+新增的人类对话功能、外貌工具、中文人设，都归这一条管。上游原版本来就能被人拿去商用，那部分我拦不住，也不归我管。

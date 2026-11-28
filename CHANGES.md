@@ -100,13 +100,13 @@ dotnet build -p:EnableModDeploy=false -p:EnableModZip=false
 
 ## 许可
 
-MIT，全文见 `LICENSE`。
+这个仓库里有两种许可：
 
-上游版权声明必须保留：
+- **上游原版代码**：MIT，全文见 `LICENSE`。上游版权声明必须保留：
 
-```
-MIT License
-Copyright (c) 2026 Duckxy
-```
+  ```
+  MIT License
+  Copyright (c) 2026 Duckxy
+  ```
 
-本仓库的改动部分同样以 MIT 发布。
+- **本仓库改动和新增的部分**：PolyForm Noncommercial 1.0.0，全文和文件清单见 `LICENSE-CHANGES`。个人使用、学习、修改、分享免费；**商业使用需要事先授权**（联系 3292513928@qq.com）。

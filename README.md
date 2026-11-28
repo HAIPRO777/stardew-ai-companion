@@ -2,7 +2,8 @@
 
 <p align="center">
   <b>This is a modified fork of <a href="https://github.com/duckxy166/stardew-ai-agent">duckxy166/stardew-ai-agent</a> (MIT, Copyright (c) 2026 Duckxy).</b><br/>
-  What we changed: <a href="CHANGES.md">CHANGES.md</a> · 中文说明: <a href="README.zh.md">README.zh.md</a>
+  What we changed: <a href="CHANGES.md">CHANGES.md</a> · 中文说明: <a href="README.zh.md">README.zh.md</a><br/>
+  <b>Upstream is MIT. Our changes are <a href="LICENSE-CHANGES">PolyForm Noncommercial 1.0.0</a>: free for personal and hobby use, commercial use requires written permission.</b>
 </p>
 
 <div align="center">
