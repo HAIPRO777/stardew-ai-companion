@@ -104,7 +104,7 @@ You need:
 Steps:
 
 1. Install SMAPI and start the game through it once.
-2. Download the latest `StardewMCP` zip from the [Releases](https://github.com/duckxy166/stardew-ai-agent/releases) page.
+2. Download the latest `StardewMCP` zip from the [Releases](https://github.com/HAIPRO777/stardew-ai-companion/releases) page.
 3. Unzip it into `Stardew Valley/Mods/`, so you get `Mods/StardewMCP/` (not a folder nested twice).
 4. Start the game through SMAPI. If the install worked, the SMAPI console shows
    `Agent MCP at http://localhost:8770/mcp`.
@@ -234,17 +234,16 @@ If you find a bug, open an issue with a link to your SMAPI log; it helps a lot. 
 If watching three AIs argue over parsnips made you smile, **give the repo a star**.
 It helps other players and AI tinkerers find the project, and it tells us the next episode is worth making.
 
-<a href="https://star-history.com/#duckxy166/stardew-ai-agent&Date">
+<a href="https://star-history.com/#HAIPRO777/stardew-ai-companion&Date">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=duckxy166/stardew-ai-agent&type=Date&theme=dark">
-    <img alt="Star history" src="https://api.star-history.com/svg?repos=duckxy166/stardew-ai-agent&type=Date" width="600">
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=HAIPRO777/stardew-ai-companion&type=Date&theme=dark">
+    <img alt="Star history" src="https://api.star-history.com/svg?repos=HAIPRO777/stardew-ai-companion&type=Date" width="600">
   </picture>
 </a>
 
 More ways to help:
 
 - 📺 Follow the series on YouTube: [@LDuckxy](https://www.youtube.com/@LDuckxy)
-- 💖 Support development through [GitHub Sponsors](https://github.com/sponsors/duckxy166)
 - 🐛 Report bugs and send pull requests: [CONTRIBUTING.md](CONTRIBUTING.md)
 
 ## Build from source

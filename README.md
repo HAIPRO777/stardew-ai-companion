@@ -106,7 +106,7 @@ AI 3 ตัวย้ายมาอยู่ฟาร์มเดียวกั
 ขั้นตอน:
 
 1. ลง SMAPI แล้วเปิดเกมผ่าน SMAPI หนึ่งครั้ง
-2. ดาวน์โหลดไฟล์ zip `StardewMCP` ตัวล่าสุดจากหน้า [Releases](https://github.com/duckxy166/stardew-ai-agent/releases)
+2. ดาวน์โหลดไฟล์ zip `StardewMCP` ตัวล่าสุดจากหน้า [Releases](https://github.com/HAIPRO777/stardew-ai-companion/releases)
 3. แตกไฟล์ไว้ใน `Stardew Valley/Mods/` ให้ได้โฟลเดอร์ `Mods/StardewMCP/` (ระวังอย่าให้ซ้อนกันสองชั้น)
 4. เปิดเกมผ่าน SMAPI ถ้าติดตั้งถูก หน้าต่างคอนโซลของ SMAPI จะขึ้นข้อความ `Agent MCP at http://localhost:8770/mcp`
 
@@ -229,17 +229,16 @@ AI 3 ตัวย้ายมาอยู่ฟาร์มเดียวกั
 ถ้าดู AI สามตัวแย่งหัวผักกาดกันแล้วยิ้มได้ **ฝากกด Star ให้ repo นี้หน่อย**
 ช่วยให้คนเล่นเกมและคนสาย AI เจอโปรเจกต์นี้ และเป็นกำลังใจให้ทำตอนต่อไป
 
-<a href="https://star-history.com/#duckxy166/stardew-ai-agent&Date">
+<a href="https://star-history.com/#HAIPRO777/stardew-ai-companion&Date">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=duckxy166/stardew-ai-agent&type=Date&theme=dark">
-    <img alt="Star history" src="https://api.star-history.com/svg?repos=duckxy166/stardew-ai-agent&type=Date" width="600">
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=HAIPRO777/stardew-ai-companion&type=Date&theme=dark">
+    <img alt="Star history" src="https://api.star-history.com/svg?repos=HAIPRO777/stardew-ai-companion&type=Date" width="600">
   </picture>
 </a>
 
 ช่วยได้อีกหลายทาง:
 
 - 📺 ติดตามซีรีส์บน YouTube: [@LDuckxy](https://www.youtube.com/@LDuckxy)
-- 💖 สนับสนุนผู้พัฒนาผ่าน [GitHub Sponsors](https://github.com/sponsors/duckxy166)
 - 🐛 แจ้งบั๊กหรือส่ง pull request: [CONTRIBUTING.md](CONTRIBUTING.md)
 
 ## Build เอง
