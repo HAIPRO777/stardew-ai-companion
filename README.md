@@ -15,8 +15,8 @@
 ปล่อยให้ AI เล่นคนเดียว เล่นไปพร้อมกับเรา หรือให้ AI 3 ตัวทำฟาร์มเดียวกันก็ได้
 ใช้ได้กับ Claude, GPT, Gemini หรือโมเดลที่รันในเครื่องตัวเอง
 
-[![Latest release](https://img.shields.io/github/v/release/duckxy166/stardew-ai-agent?style=flat-square&label=release&color=4caf50)](https://github.com/duckxy166/stardew-ai-agent/releases/latest)
-[![GitHub stars](https://img.shields.io/github/stars/duckxy166/stardew-ai-agent?style=flat-square&color=f5c518)](https://github.com/duckxy166/stardew-ai-agent/stargazers)
+[![Latest release](https://img.shields.io/github/v/release/HAIPRO777/stardew-ai-companion?style=flat-square&label=release&color=4caf50)](https://github.com/HAIPRO777/stardew-ai-companion/releases/latest)
+[![GitHub stars](https://img.shields.io/github/stars/HAIPRO777/stardew-ai-companion?style=flat-square&color=f5c518)](https://github.com/HAIPRO777/stardew-ai-companion/stargazers)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
 ![Stardew Valley 1.6+](https://img.shields.io/badge/Stardew_Valley-1.6+-7cb342?style=flat-square)
 ![SMAPI 4.0+](https://img.shields.io/badge/SMAPI-4.0+-5c6bc0?style=flat-square)
