@@ -1,0 +1,32 @@
+# 编译产物
+bin/
+obj/
+*.dll
+*.pdb
+*.zip
+
+# 运行日志
+*.log
+logs/
+
+# 带真实 key 的配置（只允许占位符示例进仓库）
+config.local.json
+
+# 本机运维档案（含存档名和本地路径，不进公开仓库）
+小春档案.md
+*.bak
+*.bak-*
+
+# IDE / 编辑器
+.vs/
+.vscode/
+.idea/
+*.user
+
+# Python 缓存
+__pycache__/
+*.pyc
+.venv/
+
+# 带真实 key 的运行配置（上游原本就挡这个，补回防误传密钥）
+mod/StardewMCP/config.json

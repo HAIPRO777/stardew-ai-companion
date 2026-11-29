@@ -1,0 +1,10 @@
+{
+  "Name": "Stardew MCP",
+  "Author": "Duckxy",
+  "Version": "0.3.0",
+  "Description": "AI farmers for Stardew Valley: up to three AIs (Claude, GPT, Gemini or a local model) play split-screen co-op with you, or any MCP client plays through the in-game MCP server.",
+  "UniqueID": "Duckxy.StardewMCP",
+  "EntryDll": "StardewMCP.dll",
+  "MinimumApiVersion": "4.0.0",
+  "UpdateKeys": [ "GitHub:duckxy166/stardew-ai-agent" ]
+}
